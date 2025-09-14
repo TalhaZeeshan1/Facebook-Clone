@@ -1,0 +1,178 @@
+*{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;;
+    
+}
+
+body{
+    background-color: #F1F2F6;
+    
+    
+    
+}
+.main{
+    background-color: white;
+    width: 955px ;
+    height: 1128px ;
+    margin-top: 25px;
+    padding: 20px;
+    margin-left: 460px;
+    border: 1px solid rgb(202, 201, 201);
+    border-radius: 5px;
+    
+}
+.top{
+    display: flex;
+    margin-top: 10px;
+}
+.dp{
+    width: 65.45;
+    height: 65.45;
+    border-radius: 100%;
+    margin-left: 8px;
+}
+.content1{
+    margin-top: 15px;
+    margin-left: 30px;
+}
+.name{
+    font-weight: 700;
+}
+.date{
+    margin-top: 1px;
+    color: #6b6b6b;
+   
+}
+.heading{
+    font-size: large;
+    margin-left: 8px;
+    font-weight: 700;
+    margin-top:20px;
+}
+.caption{
+    margin-left: 8px;
+    margin-top: 20px;
+}
+.img-box{
+    background-size: cover;
+    height: 625px;
+    width: 935px;
+    margin-left: 8px;
+    margin-top: 20px;
+}
+.bar1{ 
+    margin-top: 20px;
+    margin-left: 8px;
+    width: 935px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgb(212, 211, 211) ;
+}
+.insights{
+    color: #2270d5;
+    
+}
+.bar1 button{
+    margin-left: 751px;
+    background-color: #2270d5;
+    color: white;
+    font-size: 13px;
+    border: none;
+    height: 39;
+    width: 94;
+    border-radius: 5px;
+    
+}
+.bar2{
+    margin-top: 20px;
+    margin-left: 8px;
+    width: 935px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid rgb(212, 211, 211) ;
+    color: #6b6b6b;
+}
+.likecount{
+    display: flex;
+    align-items: center;
+    
+
+}
+.icons{
+    width: 20px;
+    height: 20px;
+    margin-right: -5px;
+}
+.count{
+    margin-left: 10px;
+}
+.bar3{
+    margin-top: 20px;
+    margin-left: 8px;
+    width: 935px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: 2px solid rgb(212, 211, 211) ;
+}
+.interact{
+    width: 30px;
+    height: 25px;
+    margin-right: 8px;
+}
+.reactions{
+    display: flex;
+    align-items: center;
+    color: #6b6b6b;
+    font-weight: 600;
+    cursor: pointer;
+}
+.dp2{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+}
+.bar4{
+    margin-top: 20px;
+    margin-left: 8px;
+    width: 935px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+}
+    
+
+.comment-box{
+    width: 100%;
+    padding-right: 10px;
+    height: 45px;
+    border-radius: 20px;
+    border: none;
+    color: #6b6b6b;
+    background-color: #f4f5f9;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    
+   
+}
+.bar4 > input:placeholder-shown{
+    
+    border: none;
+    background-color: #f4f5f9;
+    outline: none;
+    padding-left: 15px;
+}
+.emoji-div{
+    display: flex;
+    align-items: center;
+    margin: 0px 3px;
+}
+.emoji{
+    
+    width: 20px;
+    height: 16px;
+}
